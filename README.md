@@ -1,5 +1,7 @@
 # men_te_ka_luo
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 强化学习**蒙特卡洛（Monte Carlo）**方法练习代码，包含基于 3×4 `GridWorld` 的蒙特卡洛控制（MC Control）以及重要性采样（Importance Sampling）实验。
 
 ## 文件说明
